@@ -1,0 +1,8 @@
+node_modules/
+.env
+storage/
+logs/
+*.log
+.DS_Store
+playwright/.cache/
+playwright/.local-browsers/

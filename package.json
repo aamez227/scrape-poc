@@ -1,0 +1,35 @@
+{
+  "name": "scraping",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "postinstall": "npx playwright install chromium || echo 'Warning: Failed to install Playwright browsers. Please run: npx playwright install chromium'"
+  },
+  "keywords": [
+    "scraping",
+    "playwright",
+    "gemini",
+    "ai",
+    "automation"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google/genai": "^1.38.0",
+    "cors": "^2.8.5",
+    "csv-writer": "^1.6.0",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-rate-limit": "^7.1.5",
+    "imap": "^0.8.19",
+    "mailparser": "^3.6.5",
+    "playwright": "^1.40.0",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.0",
+    "uuid": "^9.0.1",
+    "winston": "^3.11.0"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "server": {
+    "port": 3000
+  },
+  "scraper": {
+    "timeout": 30000,
+    "waitUntil": "networkidle",
+    "retryAttempts": 3,
+    "retryDelay": 1000,
+    "rateLimitDelay": 1000
+  },
+  "auth": {
+    "otpTimeout": 300000,
+    "otpPollInterval": 2000,
+    "maxOtpRetries": 3
+  },
+  "gemini": {
+    "model": "gemini-3-flash-preview",
+    "maxTokens": 8192,
+    "temperature": 0.7
+  },
+  "storage": {
+    "basePath": "./storage",
+    "jobsPath": "./storage/jobs",
+    "resultsPath": "./storage/results",
+    "cookiesPath": "./storage/cookies"
+  }
+}
